@@ -1,0 +1,12 @@
+AGRIINTEL v0.1
+
+1. Extract the ZIP.
+2. Open the AgriIntelGitHub folder.
+3. Double-click index.html.
+4. The example dashboard will show a market ranking immediately.
+5. Try changing quantity, travel distance, market fees or cultivation costs.
+6. Open Data & sources to import a CSV; only use verified official prices for real decisions.
+7. To deploy, push this folder's contents to your own GitHub repository.
+   Settings > Pages > Deploy from a branch > main > /(root) > Save.
+
+The demo uses synthetic prices and transport assumptions, not a live market feed.
